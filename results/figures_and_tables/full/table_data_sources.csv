@@ -1,0 +1,57 @@
+variable,description,provider,series id,frequency,units,first observation,last observation,original source url
+us_crude,US field production of crude oil including lease condensate,EIA,MCRFPUS2,M,kb/d,2000-01-01,2026-09-01,https://www.eia.gov/dnav/pet/hist_xls/MCRFPUS2m.xls
+us_petroleum_demand,"US total petroleum products supplied, domestic consumption proxy",EIA,MTTUPUS2,M,kb/d,2000-01-01,2026-09-01,https://www.eia.gov/dnav/pet/hist_xls/MTTUPUS2m.xls
+us_refinery_utilization,US refinery percent utilization of operable capacity,EIA,WPULEUS3,W,% capacity,2000-01-07,2026-10-23,https://www.eia.gov/dnav/pet/hist_xls/WPULEUS3w.xls
+us_crude_stocks,US ending commercial crude-oil stocks excluding SPR,EIA,WCESTUS1,W,kbbl,2000-01-07,2026-10-23,https://www.eia.gov/dnav/pet/hist_xls/WCESTUS1w.xls
+us_distillate_stocks,"US ending distillate fuel-oil stocks, all sulfur grades",EIA,WDISTUS1,W,kbbl,2000-01-07,2026-10-23,https://www.eia.gov/dnav/pet/hist_xls/WDISTUS1w.xls
+us_ulsd_output,"US refinery and blender net production of distillate fuel oil, 0 to 15 ppm sulfur",EIA,MD0RP_NUS_2,M,kb/d,2004-01-01,2026-09-01,https://www.eia.gov/dnav/pet/hist_xls/MD0RP_NUS_2m.xls
+diesel_spot,New York Harbor ULSD No. 2 diesel spot price,EIA,EER_EPD2DXL0_PF4_Y35NY_DPG,D,USD/gal,2006-06-14,2026-10-26,https://www.eia.gov/dnav/pet/hist_xls/EER_EPD2DXL0_PF4_Y35NY_DPGd.xls
+heating_oil_spot,New York Harbor No. 2 heating oil spot price,EIA,EER_EPD2F_PF4_Y35NY_DPG,D,USD/gal,2000-01-05,2026-10-26,https://www.eia.gov/dnav/pet/hist_xls/EER_EPD2F_PF4_Y35NY_DPGd.xls
+gasoline_spot,New York Harbor regular reformulated gasoline spot price,EIA,EER_EPMRU_PF4_Y35NY_DPG,D,USD/gal,2000-01-04,2026-10-26,https://api.eia.gov/v2/petroleum/pri/spt/data/
+wti_front,NYMEX WTI contract 1 settlement,EIA,RCLC1,D,USD/bbl,2000-01-04,2024-04-05,https://www.eia.gov/dnav/pet/hist_xls/RCLC1d.xls
+wti_second,NYMEX WTI contract 2 settlement,EIA,RCLC2,D,USD/bbl,2000-01-04,2024-04-05,https://www.eia.gov/dnav/pet/hist_xls/RCLC2d.xls
+distillate_front,"NYMEX New York Harbor heating oil, later ULSD, contract 1 settlement",EIA,EER_EPD2F_PE1_Y35NY_DPG,D,USD/gal,2000-01-04,2024-04-05,https://api.eia.gov/v2/petroleum/pri/fut/data/
+distillate_second,"NYMEX New York Harbor heating oil, later ULSD, contract 2 settlement",EIA,EER_EPD2F_PE2_Y35NY_DPG,D,USD/gal,2000-01-04,2024-04-05,https://api.eia.gov/v2/petroleum/pri/fut/data/
+rbob_front,NYMEX NY Harbor RBOB contract 1 settlement,EIA,EER_EPMRR_PE1_Y35NY_DPG,D,USD/gal,2005-10-03,2024-04-05,https://api.eia.gov/v2/petroleum/pri/fut/data/
+rbob_second,NYMEX NY Harbor RBOB contract 2 settlement,EIA,EER_EPMRR_PE2_Y35NY_DPG,D,USD/gal,2005-10-03,2024-04-05,https://api.eia.gov/v2/petroleum/pri/fut/data/
+gas_front,NYMEX Henry Hub contract 1 settlement,EIA,RNGC1,D,USD/MMBtu,2000-01-04,2024-04-05,https://www.eia.gov/dnav/ng/hist_xls/RNGC1d.xls
+gas_second,NYMEX Henry Hub contract 2 settlement,EIA,RNGC2,D,USD/MMBtu,2000-01-04,2024-04-05,https://www.eia.gov/dnav/ng/hist_xls/RNGC2d.xls
+usd_broad,Fed nominal broad trade-weighted US dollar index,FRED,DTWEXBGS,D,index 2006-01=100,2006-01-02,2026-10-26,https://fred.stlouisfed.org/series/DTWEXBGS
+usd_broad_legacy,"Fed discontinued goods-only broad dollar index, separate methodology",FRED,DTWEXB,D,index 1997-01=100,2000-01-03,2019-12-31,https://fred.stlouisfed.org/series/DTWEXB
+effr,Effective federal funds rate,FRED,DFF,D,%,2000-01-01,2026-10-26,https://fred.stlouisfed.org/series/DFF
+fed_target_upper,FOMC federal funds target range upper limit,FRED,DFEDTARU,D,%,2008-12-16,2026-10-26,https://fred.stlouisfed.org/series/DFEDTARU
+fed_target_lower,FOMC federal funds target range lower limit,FRED,DFEDTARL,D,%,2008-12-16,2026-10-26,https://fred.stlouisfed.org/series/DFEDTARL
+fed_target_pre2008,FOMC federal funds point target before transition to range,FRED,DFEDTAR,D,%,2000-01-01,2008-12-15,https://fred.stlouisfed.org/series/DFEDTAR
+treasury_2y,US two-year constant-maturity Treasury yield,FRED,DGS2,D,%,2000-01-03,2026-10-26,https://fred.stlouisfed.org/series/DGS2
+treasury_10y,US ten-year constant-maturity Treasury yield,FRED,DGS10,D,%,2000-01-03,2026-10-26,https://fred.stlouisfed.org/series/DGS10
+us_cpi,"BLS CPI for all urban consumers, all items, seasonally adjusted",FRED,CPIAUCSL,M,index 1982–84=100,2000-01-01,2026-10-01,https://fred.stlouisfed.org/series/CPIAUCSL
+us_indpro,"Fed total industrial production, seasonally adjusted",FRED,INDPRO,M,index 2017=100,2000-01-01,2026-10-01,https://fred.stlouisfed.org/series/INDPRO
+us_nonfarm,"BLS total nonfarm payroll employment, seasonally adjusted",FRED,PAYEMS,M,thousands of jobs,2000-01-01,2026-10-01,https://fred.stlouisfed.org/series/PAYEMS
+us_unemployment,"BLS civilian unemployment rate, seasonally adjusted",FRED,UNRATE,M,%,2000-01-01,2026-10-01,https://fred.stlouisfed.org/series/UNRATE
+china_cli,OECD China amplitude-adjusted composite leading indicator,FRED,CHNLOLITONOSTSAM,M,long-term average=100,2000-01-01,2024-01-01,https://fred.stlouisfed.org/series/CHNLOLITONOSTSAM
+VIX,Cboe 30-day S&P 500 implied volatility index close,Cboe via FRED,VIXCLS,D,index points,2000-01-03,2026-10-26,https://fred.stlouisfed.org/series/VIXCLS
+ovx,Cboe 30-day USO implied volatility index close,Cboe via FRED,OVXCLS,D,index points,2007-05-10,2026-10-26,https://fred.stlouisfed.org/series/OVXCLS
+us_crude_stocks_first_print,Archived WPSR first-print commercial crude stocks,EIA,WPSR Table 1 commercial excluding SPR,W,kbbl,2011-12-30,2026-10-16,https://www.eia.gov/petroleum/supply/weekly/archive/
+world_oil_demand_annual,World: petroleum and other liquids consumption,EIA International Energy Statistics,World | petroleum and other liquids | consumption,A,kb/d,2000-01-01,2025-01-01,https://www.eia.gov/international/data/
+world_crude,World: crude oil including lease condensate production,EIA International Energy Statistics,World | crude oil including lease condensate | production,M,kb/d,2000-01-01,2026-08-01,https://www.eia.gov/international/data/
+world_liquids_output,World: total petroleum and other liquids production,EIA International Energy Statistics,World | total petroleum and other liquids | production,M,kb/d,2000-01-01,2026-08-01,https://www.eia.gov/international/data/
+opec_fixed_crude,Fixed 11-country OPEC basket: crude oil including lease condensate production,EIA International Energy Statistics,Algeria + Congo-Brazzaville + Equatorial Guinea + Gabon + Iran + Iraq + Kuwait + Libya + Nigeria + Saudi Arabia + Venezuela | crude oil including lease condensate | production,M,kb/d,2000-01-01,2026-08-01,https://www.eia.gov/international/data/
+world_oil_demand_steo,"World total (3atab, October 2026 historical columns)",EIA STEO,patc_world,M,kb/d,2022-01-01,2026-09-01,https://www.eia.gov/outlooks/steo/archives/oct26_base.xlsx
+opec_crude_steo,"OPEC total (c) (3dtab, October 2026 historical columns)",EIA STEO,copr_opec,M,kb/d,2022-01-01,2026-09-01,https://www.eia.gov/outlooks/steo/archives/oct26_base.xlsx
+opec_spare_steo,"OPEC total (3dtab, October 2026 historical columns)",EIA STEO,cops_opec,M,kb/d,2022-01-01,2026-09-01,https://www.eia.gov/outlooks/steo/archives/oct26_base.xlsx
+brent,Brent Europe spot,EIA,DCOILBRENTEU,D,USD/bbl,2000-01-04,2026-10-26,https://fred.stlouisfed.org/series/DCOILBRENTEU
+wti,WTI Cushing spot,EIA,DCOILWTICO,D,USD/bbl,2000-01-04,2026-10-26,https://fred.stlouisfed.org/series/DCOILWTICO
+henry_hub,Henry Hub spot,EIA,RNGWHHD,D,USD/MMBtu,2000-01-10,2026-10-26,https://www.eia.gov/dnav/ng/hist_xls/RNGWHHDd.xls
+xle_adjusted_close,Distribution- and split-adjusted market close; fund inception 1998-12-16,Yahoo Finance via Stage 12,XLE,D,adjusted USD/share,2000-01-03,2026-10-26,https://finance.yahoo.com/quote/XLE/history/
+xle_nav,Issuer NAV per share; fund inception 1998-12-16,State Street,XLE,D,USD/share,2003-12-01,2026-10-26,https://www.ssga.com/us/en/intermediary/etfs/library-content/products/fund-data/etfs/us/navhist-us-en-xle.xlsx
+xle_nav_total,"Cash-reinvested, split-adjusted NAV index; fund inception 1998-12-16",State Street,XLE NAV + ex-date cash,D,index (first retained quote=100),2003-12-01,2026-10-26,https://www.ssga.com/bin/v1/ssmp/fund/dividend-distribution?country=us&language=en&role=intermediary&product=etfs&ticker=XLE
+spy_nav,Issuer NAV per share; fund inception 1993-01-22,State Street,SPY,D,USD/share,2003-12-01,2026-10-26,https://www.ssga.com/us/en/intermediary/etfs/library-content/products/fund-data/etfs/us/navhist-us-en-spy.xlsx
+spy_nav_total,"Cash-reinvested, split-adjusted NAV index; fund inception 1993-01-22",State Street,SPY NAV + ex-date cash,D,index (first retained quote=100),2003-12-01,2026-10-26,https://www.ssga.com/bin/v1/ssmp/fund/dividend-distribution?country=us&language=en&role=intermediary&product=etfs&ticker=SPY
+xop_nav,Issuer NAV per share; fund inception 2006-06-19,State Street,XOP,D,USD/share,2006-06-19,2026-10-26,https://www.ssga.com/us/en/intermediary/etfs/library-content/products/fund-data/etfs/us/navhist-us-en-xop.xlsx
+xop_nav_total,"Cash-reinvested, split-adjusted NAV index; fund inception 2006-06-19",State Street,XOP NAV + ex-date cash,D,index (first retained quote=100),2006-06-20,2026-10-26,https://www.ssga.com/bin/v1/ssmp/fund/dividend-distribution?country=us&language=en&role=intermediary&product=etfs&ticker=XOP
+gpr_original,Original daily newspaper keyword GPR,Caldara and Iacoviello,GPRD,D,index,2000-01-01,2026-10-26,https://www.matteoiacoviello.com/gpr.htm
+gpr_ai,Daily GPR_AI,Iacoviello and Tong,GPR_AI,D,index,2000-01-01,2026-10-26,https://www.matteoiacoviello.com/ai_gpr
+gpr_oil,Daily GPR_OIL,Iacoviello and Tong,GPR_OIL,D,index,2000-01-01,2026-10-26,https://www.matteoiacoviello.com/ai_gpr
+gpr_keyword_matched,Daily GPR_AER,Iacoviello and Tong,GPR_AER,D,index,2000-01-01,2026-10-26,https://www.matteoiacoviello.com/ai_gpr
+gdelt_conflict_rate_per_1000,Corrected Stage 11B1 sampled complete-day conflict_rate_per_1000,GDELT Project,conflict_rate_per_1000,D,events per 1000,2015-02-20,2026-10-26,https://www.gdeltproject.org/data.html
+gdelt_threat_rate_per_1000,Corrected Stage 11B1 sampled complete-day threat_rate_per_1000,GDELT Project,threat_rate_per_1000,D,events per 1000,2015-02-20,2026-10-26,https://www.gdeltproject.org/data.html

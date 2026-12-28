@@ -1,0 +1,61 @@
+market,version,period,test,n,loss_benchmark,loss_extended,reduction_pct
+Brent,one fit through 2019,2020 to June 2021,start: last monthly average,17,189.2440308,162.3622237,14.20483754
+Brent,one fit through 2019,2020 to June 2021,start: latest daily quote,17,73.83545713,71.82158349,2.727515639
+Brent,one fit through 2019,July 2021 to February 2026,start: last monthly average,56,104.6006762,98.81149118,5.534557891
+Brent,one fit through 2019,July 2021 to February 2026,start: latest daily quote,56,60.66076549,59.76688328,1.473575558
+Brent,one fit through 2019,March to May 2026,start: last monthly average,3,1119.632232,1206.510127,-7.759502852
+Brent,one fit through 2019,March to May 2026,start: latest daily quote,3,492.0369081,498.030507,-1.218119768
+Brent,one fit through 2019,2020 to February 2026,start: last monthly average,73,124.3121423,113.6109768,8.60830268
+Brent,one fit through 2019,2020 to February 2026,start: latest daily quote,73,63.72884437,62.57414223,1.811898751
+Brent,one fit through 2019,June to November 2026,start: last monthly average,6,740.2859217,666.0004036,10.03470631
+Brent,one fit through 2019,June to November 2026,start: latest daily quote,6,526.6393365,501.4336044,4.786146877
+Brent,refit every January,2020 to June 2021,start: last monthly average,17,191.5466343,164.6699667,14.03139645
+Brent,refit every January,2020 to June 2021,start: latest daily quote,17,74.19118843,72.20822675,2.672772499
+Brent,refit every January,July 2021 to February 2026,start: last monthly average,56,104.5517166,97.80204131,6.455824422
+Brent,refit every January,July 2021 to February 2026,start: latest daily quote,56,60.91667497,60.16325712,1.236800683
+Brent,refit every January,March to May 2026,start: last monthly average,3,1125.01853,1265.72923,-12.50741179
+Brent,refit every January,March to May 2026,start: latest daily quote,3,494.3694845,511.9852379,-3.563276857
+Brent,refit every January,2020 to February 2026,start: last monthly average,73,124.810807,113.3740239,9.163295506
+Brent,refit every January,2020 to February 2026,start: latest daily quote,73,64.00800002,62.96825004,1.624406287
+Brent,refit every January,June to November 2026,start: last monthly average,6,673.2105983,564.2136996,16.19060943
+Brent,refit every January,June to November 2026,start: latest daily quote,6,495.0716238,456.6946069,7.751811056
+Brent,refit every month from 2001,2020 to June 2021,start: last monthly average,18,191.5347125,162.3453247,15.2397377
+Brent,refit every month from 2001,2020 to June 2021,start: latest daily quote,18,70.41094665,67.32046185,4.38921069
+Brent,refit every month from 2001,July 2021 to February 2026,start: last monthly average,56,104.2021315,97.28633328,6.63690665
+Brent,refit every month from 2001,July 2021 to February 2026,start: latest daily quote,56,61.10664325,60.45890663,1.06001016
+Brent,refit every month from 2001,March to May 2026,start: last monthly average,3,1125.432156,1262.941741,-12.21838064
+Brent,refit every month from 2001,March to May 2026,start: latest daily quote,3,496.7151532,518.0151897,-4.288179328
+Brent,refit every month from 2001,2020 to February 2026,start: last monthly average,74,125.4451917,113.1114934,9.831941901
+Brent,refit every month from 2001,2020 to February 2026,start: latest daily quote,74,63.36985219,62.12793357,1.959794084
+Brent,refit every month from 2001,June to November 2026,start: last monthly average,6,658.3954202,573.8812492,12.83638499
+Brent,refit every month from 2001,June to November 2026,start: latest daily quote,6,461.1042395,432.4644823,6.211124239
+WTI,one fit through 2019,2020 to June 2021,start: last monthly average,17,164.4960897,136.6863972,16.90599003
+WTI,one fit through 2019,2020 to June 2021,start: latest daily quote,17,58.44723852,55.93775684,4.293584689
+WTI,one fit through 2019,July 2021 to February 2026,start: last monthly average,56,85.78203421,81.30653752,5.217289063
+WTI,one fit through 2019,July 2021 to February 2026,start: latest daily quote,56,51.49145781,51.13327368,0.6956185417
+WTI,one fit through 2019,March to May 2026,start: last monthly average,3,683.7529971,775.7919952,-13.46085479
+WTI,one fit through 2019,March to May 2026,start: latest daily quote,3,252.457016,273.0641321,-8.162623652
+WTI,one fit through 2019,2020 to February 2026,start: last monthly average,73,104.1127047,94.20321717,9.51803868
+WTI,one fit through 2019,2020 to February 2026,start: latest daily quote,73,53.11129715,52.25212592,1.61768075
+WTI,one fit through 2019,June to November 2026,start: last monthly average,6,261.8046554,214.4504881,18.0875956
+WTI,one fit through 2019,June to November 2026,start: latest daily quote,6,174.7176784,161.6694193,7.468196257
+WTI,refit every January,2020 to June 2021,start: last monthly average,17,166.3668337,138.8530544,16.53801945
+WTI,refit every January,2020 to June 2021,start: latest daily quote,17,58.36726767,55.99699287,4.060965843
+WTI,refit every January,July 2021 to February 2026,start: last monthly average,56,85.75391755,80.4081322,6.233867221
+WTI,refit every January,July 2021 to February 2026,start: latest daily quote,56,51.87266805,51.61688048,0.4931066348
+WTI,refit every January,March to May 2026,start: last monthly average,3,695.255283,830.7030719,-19.48173459
+WTI,refit every January,March to May 2026,start: latest daily quote,3,262.4009995,293.9637142,-12.02842777
+WTI,refit every January,2020 to February 2026,start: last monthly average,73,104.5267884,94.01859353,10.05311181
+WTI,refit every January,2020 to February 2026,start: latest daily quote,73,53.38510906,52.63690665,1.401518919
+WTI,refit every January,June to November 2026,start: last monthly average,6,227.7850773,166.4463863,26.92831846
+WTI,refit every January,June to November 2026,start: latest daily quote,6,156.4922733,136.6880094,12.65510648
+WTI,refit every month from 2001,2020 to June 2021,start: last monthly average,18,163.5011112,137.8303604,15.70065832
+WTI,refit every month from 2001,2020 to June 2021,start: latest daily quote,18,55.18722762,51.77143529,6.189461716
+WTI,refit every month from 2001,July 2021 to February 2026,start: last monthly average,56,85.68982268,80.08551567,6.540224768
+WTI,refit every month from 2001,July 2021 to February 2026,start: latest daily quote,56,51.81196873,51.57286986,0.4614742075
+WTI,refit every month from 2001,March to May 2026,start: last monthly average,3,694.9037077,826.4465333,-18.92964796
+WTI,refit every month from 2001,March to May 2026,start: latest daily quote,3,262.2625889,292.6498082,-11.5865627
+WTI,refit every month from 2001,2020 to February 2026,start: last monthly average,74,104.6168929,94.13155898,10.02260113
+WTI,refit every month from 2001,2020 to February 2026,start: latest daily quote,74,52.63297765,51.62116956,1.922384284
+WTI,refit every month from 2001,June to November 2026,start: last monthly average,6,230.1279787,180.0860953,21.74524092
+WTI,refit every month from 2001,June to November 2026,start: latest daily quote,6,155.2224135,138.4432391,10.80976256

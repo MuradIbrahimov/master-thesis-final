@@ -1,0 +1,3 @@
+market,target,score,t,raw_p,holm_p
+Brent,price,oil_direction,-0.28824127,0.61341897,1
+WTI,price,oil_direction,-0.43555603,0.66842056,1

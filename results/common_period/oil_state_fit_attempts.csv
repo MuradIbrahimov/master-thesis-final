@@ -1,0 +1,9 @@
+market,model,seed,valid,log_likelihood,warning,error
+Brent,MS-Gaussian,1201,True,-10308.87501,,
+Brent,MS-Gaussian,1202,True,-10308.87501,,
+Brent,MS-Gaussian,1203,True,-10308.87501,,
+Brent,GARCH-t,,True,-10107.53087,,
+WTI,MS-Gaussian,1201,True,-10313.02011,,
+WTI,MS-Gaussian,1202,True,-10313.02011,,
+WTI,MS-Gaussian,1203,True,-10313.02011,,
+WTI,GARCH-t,,True,-10141.92597,,

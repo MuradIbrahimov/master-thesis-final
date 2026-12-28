@@ -1,0 +1,5 @@
+Predictor,Transition,P at p10 (%),P at p90 (%),Change (pp),Delta 95% CI (pp),Bootstrap 95% CI (pp)
+GPR,Low → high,1.63,5.19,+3.57,"[+1.07, +6.07]","[+1.68, +7.67]"
+GPR,High → high,90.18,85.07,-5.11,"[-14.81, +4.59]",—
+VIX,Low → high,2.95,1.66,-1.30,"[-3.75, +1.15]",—
+VIX,High → high,78.27,97.58,+19.31,"[+2.50, +36.11]","[+10.67, +34.91]"

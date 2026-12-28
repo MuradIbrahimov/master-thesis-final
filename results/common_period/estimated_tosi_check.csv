@@ -1,0 +1,2 @@
+train_n,train_correlation,n,correlation,mse_estimate,mse_training_mean,mse_last_value,passed
+58,0.6515083886,73,0.6377690683,0.6553378588,1.144581766,1.38545815,True

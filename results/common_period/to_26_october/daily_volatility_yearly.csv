@@ -1,0 +1,3 @@
+market,test,refit,n,first_date,last_date,loss_benchmark,loss_extended,difference,low95,high95,raw_p
+Brent,M5 against B1-t,every January,1712,2020-01-02,2026-10-26,2.927441814,3.367273452,0.4398316379,-0.3177765858,0.8830243038,0.1324
+WTI,M5 against B1-t,every January,1703,2020-01-02,2026-10-26,2.906868127,3.138990638,0.2321225114,-0.1165879452,0.4749199492,0.1214

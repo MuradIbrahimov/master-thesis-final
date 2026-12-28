@@ -1,0 +1,9 @@
+market,family,change,covariance_valid,effect_pp,se_pp,low_pp,high_pp
+Brent,Gaussian,gpr_entry,True,3.216026491,1.160200916,0.9420326953,5.490020287
+Brent,Gaussian,vix_persistence,True,20.43205594,7.174322643,6.37038356,34.49372832
+Brent,Student-t,gpr_entry,True,3.205870667,1.50274564,0.2604892126,6.151252122
+Brent,Student-t,vix_persistence,True,-0.2084731528,0.4760881723,-1.141605971,0.7246596649
+WTI,Gaussian,gpr_entry,True,1.19397019,0.7389858645,-0.2544421048,2.642382484
+WTI,Gaussian,vix_persistence,True,7.517865871,4.077863972,-0.4747475136,15.51047926
+WTI,Student-t,gpr_entry,True,-2.220960013,1.427830149,-5.019507106,0.5775870794
+WTI,Student-t,vix_persistence,True,2.752916975,1.585350704,-0.3543704057,5.860204355

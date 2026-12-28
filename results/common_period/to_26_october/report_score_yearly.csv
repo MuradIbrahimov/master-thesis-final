@@ -1,0 +1,3 @@
+market,test,refit,n,first_date,last_date,loss_benchmark,loss_extended,difference,low95,high95,raw_p
+Brent,price: finbert score,every January,81,2020-01-14,2026-09-09,83.60138081,82.69115212,-0.9102286854,-2.118152299,0.5425345669,0.1828
+WTI,price: finbert score,every January,81,2020-01-14,2026-09-09,89.89313401,89.04113332,-0.8520006957,-1.9351634,0.3621922001,0.1437

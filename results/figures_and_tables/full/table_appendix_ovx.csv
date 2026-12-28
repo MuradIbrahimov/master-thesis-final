@@ -1,0 +1,37 @@
+oil,case,hypothesis,restricted,full,n,parameters restricted,parameters full,lr,nominal chi2 p,inference status,Source,period,model,QLIKE,MSE,MAE,NLL
+brent,brent_validation,H6,M4_new,M6_new,2174,8.0,10.0,89.79491482,3.17162618948e-20,nominal reference only; parametric bootstrap required,results/ovx/11a_brent_nested_lr.csv,,,,,,
+brent,brent_validation,H7,M6_new,M7_new,2174,10.0,12.0,0.8680344,0.64790111149,nominal reference only; parametric bootstrap required,results/ovx/11a_brent_nested_lr.csv,,,,,,
+brent,brent_validation,OVX beyond VIX and GPR,M5_new,M7_new,2174,10.0,12.0,90.0682625,2.76646576899e-20,nominal reference only; parametric bootstrap required,results/ovx/11a_brent_nested_lr.csv,,,,,,
+brent,brent_later,H6,M4_new,M6_new,3194,8.0,10.0,129.85368848,6.34789623748e-29,nominal reference only; parametric bootstrap required,results/ovx/11a_brent_nested_lr.csv,,,,,,
+brent,brent_later,H7,M6_new,M7_new,3194,10.0,12.0,1.06000582,0.58860325684,nominal reference only; parametric bootstrap required,results/ovx/11a_brent_nested_lr.csv,,,,,,
+brent,brent_later,OVX beyond VIX and GPR,M5_new,M7_new,3194,10.0,12.0,128.74593436,1.10452505029e-28,nominal reference only; parametric bootstrap required,results/ovx/11a_brent_nested_lr.csv,,,,,,
+wti,wti_validation,H6,M4_new,M6_new,2122,8.0,10.0,71.64176542,2.77452282624e-16,nominal reference only; parametric bootstrap required,results/ovx/11a_wti_nested_lr.csv,,,,,,
+wti,wti_validation,H7,M6_new,M7_new,2122,10.0,12.0,0.390328519999,0.822699510335,nominal reference only; parametric bootstrap required,results/ovx/11a_wti_nested_lr.csv,,,,,,
+wti,wti_validation,OVX beyond VIX and GPR,M5_new,M7_new,2122,10.0,12.0,69.34870344,8.73213385575e-16,nominal reference only; parametric bootstrap required,results/ovx/11a_wti_nested_lr.csv,,,,,,
+wti,wti_later,H6,M4_new,M6_new,3123,8.0,10.0,108.27815524,3.07395378811e-24,nominal reference only; parametric bootstrap required,results/ovx/11a_wti_nested_lr.csv,,,,,,
+wti,wti_later,H7,M6_new,M7_new,3123,10.0,12.0,1.1651809,0.558449854801,nominal reference only; parametric bootstrap required,results/ovx/11a_wti_nested_lr.csv,,,,,,
+wti,wti_later,OVX beyond VIX and GPR,M5_new,M7_new,3123,10.0,12.0,104.82931518,1.72426271731e-23,nominal reference only; parametric bootstrap required,results/ovx/11a_wti_nested_lr.csv,,,,,,
+,,,,,1725,,,,,,results/ovx/11a_brent_performance.csv,Test 2020–26,B1,2.92179928174,12647.6075328,17.1512712219,2.3798797384
+,,,,,1725,,,,,,results/ovx/11a_brent_performance.csv,Test 2020–26,B1-t,2.9277605891,12663.6754555,17.1938067363,2.32871698647
+,,,,,1725,,,,,,results/ovx/11a_brent_performance.csv,Test 2020–26,M4_new,3.48883813734,13346.555579,13.3288088045,2.62729129939
+,,,,,1725,,,,,,results/ovx/11a_brent_performance.csv,Test 2020–26,M5_new,3.47530843523,13345.5891234,13.4409871365,2.62553991943
+,,,,,1725,,,,,,results/ovx/11a_brent_performance.csv,Test 2020–26,M6_new,3.34028686196,13321.386119,13.4759745072,2.57064220908
+,,,,,1725,,,,,,results/ovx/11a_brent_performance.csv,Test 2020–26,M7_new,3.35793944723,13323.5533316,13.469789519,2.57482637275
+,,,,,1020,,,,,,results/ovx/11a_brent_performance.csv,Validation 2016–19,B1,2.43686487005,90.0849698168,5.19714064623,2.13731863422
+,,,,,1020,,,,,,results/ovx/11a_brent_performance.csv,Validation 2016–19,B1-t,2.43789018851,90.0873440825,5.19305870416,2.12028985105
+,,,,,1020,,,,,,results/ovx/11a_brent_performance.csv,Validation 2016–19,M4_new,2.49356202265,91.5004156797,4.77753815848,2.1573723219
+,,,,,1020,,,,,,results/ovx/11a_brent_performance.csv,Validation 2016–19,M5_new,2.48547046953,91.0523317415,4.8705283812,2.15431945499
+,,,,,1020,,,,,,results/ovx/11a_brent_performance.csv,Validation 2016–19,M6_new,2.42214040232,87.5373527053,4.57899827172,2.13170769582
+,,,,,1020,,,,,,results/ovx/11a_brent_performance.csv,Validation 2016–19,M7_new,2.42423043407,87.5277389869,4.57538374401,2.13286765666
+,,,,,1703,,,,,,results/ovx/11a_wti_performance.csv,Test 2020–26,B1,2.8925672187,4558.94336213,14.5363186948,2.36553595924
+,,,,,1703,,,,,,results/ovx/11a_wti_performance.csv,Test 2020–26,B1-t,2.90389572091,4585.36669644,14.7237122365,2.33193117536
+,,,,,1703,,,,,,results/ovx/11a_wti_performance.csv,Test 2020–26,M4_new,3.12215518427,5282.48678757,12.9570712177,2.46346077491
+,,,,,1703,,,,,,results/ovx/11a_wti_performance.csv,Test 2020–26,M5_new,3.10554506167,5278.24596465,13.3967828521,2.45749794862
+,,,,,1703,,,,,,results/ovx/11a_wti_performance.csv,Test 2020–26,M6_new,3.06728159937,5267.85428745,13.28474367,2.45021393991
+,,,,,1703,,,,,,results/ovx/11a_wti_performance.csv,Test 2020–26,M7_new,3.07020591612,5269.74983842,13.4148698605,2.45295041792
+,,,,,1001,,,,,,results/ovx/11a_wti_performance.csv,Validation 2016–19,B1,2.47476685708,136.199130647,5.51911507521,2.15635386693
+,,,,,1001,,,,,,results/ovx/11a_wti_performance.csv,Validation 2016–19,B1-t,2.47595505952,136.48364144,5.5379005151,2.12230333288
+,,,,,1001,,,,,,results/ovx/11a_wti_performance.csv,Validation 2016–19,M4_new,2.52535516407,139.918562022,5.47552329658,2.14101508417
+,,,,,1001,,,,,,results/ovx/11a_wti_performance.csv,Validation 2016–19,M5_new,2.52353052768,138.647906318,5.43915658729,2.13918464086
+,,,,,1001,,,,,,results/ovx/11a_wti_performance.csv,Validation 2016–19,M6_new,2.44483819652,132.633298417,5.30981311531,2.1217166277
+,,,,,1001,,,,,,results/ovx/11a_wti_performance.csv,Validation 2016–19,M7_new,2.4478300193,132.987414271,5.32984269746,2.12236352838

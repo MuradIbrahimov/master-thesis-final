@@ -1,0 +1,7 @@
+market,scenario,horizon,method,model_a,model_b,n,hac_bandwidth,statistic,p_diagnostic
+Brent,primary_real,1,DM-HLN,M1,MS_mean,246,4,-1.46646858282,0.143803021334
+Brent,primary_real,1,DM-HLN,M5,XGB_M5,246,4,-0.998685707706,0.318932296798
+Brent,primary_real,1,Clark-West,M0,M1,246,4,2.25611348581,0.0120317623849
+WTI,primary_real,1,DM-HLN,M1,MS_mean,246,4,-1.47410496982,0.141737066891
+WTI,primary_real,1,DM-HLN,M5,XGB_M5,246,4,-0.698878965265,0.485290572312
+WTI,primary_real,1,Clark-West,M0,M1,246,4,2.03009508676,0.0211734374289

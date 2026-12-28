@@ -1,0 +1,13 @@
+Parameter,M1,M4,M5
+P(low → low),0.9734 (0.0091),—,—
+P(high → low),0.0564 (0.0143),—,—
+Low-origin logit intercept,—,3.3454 (0.2680),3.6051 (0.3067)
+High-origin logit intercept,—,-2.1586 (0.3210),-2.2786 (0.2912)
+"GPR slope, low origin",—,—,-0.7113 (0.2577)
+"GPR slope, high origin",—,—,0.2833 (0.2729)
+"VIX slope, low origin",—,0.1168 (0.2706),0.2829 (0.2769)
+"VIX slope, high origin",—,-1.1755 (0.3967),-1.1543 (0.3821)
+Low-state mean (%),0.12 (0.04),0.11 (0.04),0.11 (0.04)
+High-state mean (%),-0.23 (0.11),-0.25 (0.13),-0.28 (0.13)
+Low-state variance (%²),2.4795 (0.2470),2.5908 (0.1622),2.6649 (0.1568)
+High-state variance (%²),11.8992 (1.1205),13.2927 (1.0884),13.4961 (1.0644)

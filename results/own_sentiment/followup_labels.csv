@@ -1,0 +1,9 @@
+labels,part,method,n,agreement,low95,high95,macro_f1,kappa,opposite_sign,signed_labels,mcnemar_p
+author_first,all,oil_direction,150,0.706667,0.629377,0.773636,0.708682,0.560059,6,100,5.85396e-06
+author_first,all,FinBERT,150,0.453333,0.375825,0.533172,0.458121,0.179945,45,100,5.85396e-06
+author_first,labels not seen,oil_direction,94,0.744681,0.648142,0.822007,0.745945,0.616978,3,63,5.6141e-06
+author_first,labels not seen,FinBERT,94,0.404255,0.310702,0.505327,0.416667,0.105066,34,63,5.6141e-06
+claude,all,oil_direction,150,0.7,0.62242,0.767592,0.703732,0.54783,5,92,6.2095e-08
+claude,all,FinBERT,150,0.406667,0.331341,0.486653,0.407863,0.128818,42,92,6.2095e-08
+claude,labels not seen,oil_direction,94,0.744681,0.648142,0.822007,0.745945,0.616978,3,63,5.6141e-06
+claude,labels not seen,FinBERT,94,0.404255,0.310702,0.505327,0.416667,0.105066,34,63,5.6141e-06

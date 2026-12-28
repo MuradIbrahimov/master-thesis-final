@@ -1,0 +1,7 @@
+market,test,n,first_date,last_date,loss_benchmark,loss_extended,difference
+Brent,M5 against B1-t,24,2026-10-28,2026-11-30,4.245748408,4.514897421,0.2691490132
+WTI,M5 against B1-t,23,2026-10-28,2026-11-30,3.429247738,3.652708821,0.2234610831
+Brent,tone,20,2026-10-28,2026-11-24,5.262427595,5.14428408,-0.118143515
+WTI,tone,19,2026-10-28,2026-11-23,3.529395411,3.472329184,-0.05706622632
+Brent,price: finbert score,0,,,,,
+WTI,price: finbert score,0,,,,,

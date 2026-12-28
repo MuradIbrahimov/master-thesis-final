@@ -1,0 +1,130 @@
+market,model,parameter,estimate,std error,Source
+Brent,M1,p[0->0],0.9734188915302251,0.009072068937506906,results/tables/04_m1_parameters.csv
+Brent,M1,p[1->0],0.05638434300313457,0.014263406012400991,results/tables/04_m1_parameters.csv
+Brent,M1,const[0],0.12239628821737196,0.038936338928414006,results/tables/04_m1_parameters.csv
+Brent,M1,const[1],-0.2325119901998474,0.11215962029468513,results/tables/04_m1_parameters.csv
+Brent,M1,sigma2[0],2.479451833011555,0.24700597291685683,results/tables/04_m1_parameters.csv
+Brent,M1,sigma2[1],11.899228317267966,1.1205214999435316,results/tables/04_m1_parameters.csv
+Brent,M4,p[0->0].tvtp0,3.3453746183448447,0.26801122457502974,results/tables/04_m4_parameters.csv
+Brent,M4,p[1->0].tvtp0,-2.1586447559791826,0.32096933489094936,results/tables/04_m4_parameters.csv
+Brent,M4,p[0->0].tvtp1,0.1167608058620203,0.2705856765355253,results/tables/04_m4_parameters.csv
+Brent,M4,p[1->0].tvtp1,-1.1755448081089825,0.3966673089497172,results/tables/04_m4_parameters.csv
+Brent,M4,const[0],0.10530867383124227,0.036484490731001525,results/tables/04_m4_parameters.csv
+Brent,M4,const[1],-0.24982919629412487,0.1279097489981056,results/tables/04_m4_parameters.csv
+Brent,M4,sigma2[0],2.5908044322006916,0.16217904693315888,results/tables/04_m4_parameters.csv
+Brent,M4,sigma2[1],13.292739950862435,1.0883887643686667,results/tables/04_m4_parameters.csv
+Brent,M5,p[0->0].tvtp0,3.605063681470697,0.3066610000412459,results/tables/04_m5_parameters.csv
+Brent,M5,p[1->0].tvtp0,-2.2786482363072804,0.2912165374504512,results/tables/04_m5_parameters.csv
+Brent,M5,p[0->0].tvtp1,-0.7113428561214807,0.25774877521246,results/tables/04_m5_parameters.csv
+Brent,M5,p[1->0].tvtp1,0.28331524870900693,0.27289199831007194,results/tables/04_m5_parameters.csv
+Brent,M5,p[0->0].tvtp2,0.28288224999785144,0.2768963154696695,results/tables/04_m5_parameters.csv
+Brent,M5,p[1->0].tvtp2,-1.1542586086963793,0.3820741096719682,results/tables/04_m5_parameters.csv
+Brent,M5,const[0],0.10942082393064384,0.03598288267840518,results/tables/04_m5_parameters.csv
+Brent,M5,const[1],-0.2757865555472818,0.13277314014203337,results/tables/04_m5_parameters.csv
+Brent,M5,sigma2[0],2.6649328470235383,0.15676678820909767,results/tables/04_m5_parameters.csv
+Brent,M5,sigma2[1],13.496129463206506,1.0644064246112939,results/tables/04_m5_parameters.csv
+Brent,M2,p[0->0],0.9862442785,,results/tables/03_m2_parameters.csv
+Brent,M2,p[1->0],0.004074298519,0.001643605765,results/tables/03_m2_parameters.csv
+Brent,M2,p[2->0],8.034837064e-12,,results/tables/03_m2_parameters.csv
+Brent,M2,p[0->1],0.01375428961,0.004119231222,results/tables/03_m2_parameters.csv
+Brent,M2,p[1->1],0.9894988078,0.00292814845,results/tables/03_m2_parameters.csv
+Brent,M2,p[2->1],0.03919806701,0.01403590247,results/tables/03_m2_parameters.csv
+Brent,M2,const[0],0.04821454016,0.04419284114,results/tables/03_m2_parameters.csv
+Brent,M2,const[1],0.0713628792,0.04389420025,results/tables/03_m2_parameters.csv
+Brent,M2,const[2],-0.4351636037,0.2295436671,results/tables/03_m2_parameters.csv
+Brent,M2,sigma2[0],1.113223745,0.09872793667,results/tables/03_m2_parameters.csv
+Brent,M2,sigma2[1],4.397863124,0.1750654961,results/tables/03_m2_parameters.csv
+Brent,M2,sigma2[2],20.11598699,1.759475881,results/tables/03_m2_parameters.csv
+Brent,M2 corrected sample,p[0->0],0.9862510267328364,5.271219095312508e-05,results/tables/03_correction_m2_parameters.csv
+Brent,M2 corrected sample,p[1->0],0.004075799651205181,0.0016141871342524553,results/tables/03_correction_m2_parameters.csv
+Brent,M2 corrected sample,p[2->0],3.322744006630733e-20,,results/tables/03_correction_m2_parameters.csv
+Brent,M2 corrected sample,p[0->1],0.013748855452117195,1.678564110548879e-05,results/tables/03_correction_m2_parameters.csv
+Brent,M2 corrected sample,p[1->1],0.989498451632696,0.0028414113468356417,results/tables/03_correction_m2_parameters.csv
+Brent,M2 corrected sample,p[2->1],0.03916202259461488,0.013921189563272018,results/tables/03_correction_m2_parameters.csv
+Brent,M2 corrected sample,const[0],0.048232770546764864,0.04252737617128932,results/tables/03_correction_m2_parameters.csv
+Brent,M2 corrected sample,const[1],0.07137379219408412,0.04370774716420443,results/tables/03_correction_m2_parameters.csv
+Brent,M2 corrected sample,const[2],-0.4363777806870515,0.2295723490448938,results/tables/03_correction_m2_parameters.csv
+Brent,M2 corrected sample,sigma2[0],1.1131837354577951,0.0905189862136043,results/tables/03_correction_m2_parameters.csv
+Brent,M2 corrected sample,sigma2[1],4.397838398002052,0.16705336122043066,results/tables/03_correction_m2_parameters.csv
+Brent,M2 corrected sample,sigma2[2],20.118345624439804,1.7598983926182994,results/tables/03_correction_m2_parameters.csv
+Brent,M4,low_to_high_intercept,-3.34516426824,,results/student_t/student_t_model_parameters.csv
+Brent,M4,low_to_high_vix,-0.116994686959,,results/student_t/student_t_model_parameters.csv
+Brent,M4,high_to_high_intercept,2.15871593241,,results/student_t/student_t_model_parameters.csv
+Brent,M4,high_to_high_vix,1.17561685312,,results/student_t/student_t_model_parameters.csv
+Brent,M4,mean_low,0.105318244097,,results/student_t/student_t_model_parameters.csv
+Brent,M4,mean_high,-0.24978545536,,results/student_t/student_t_model_parameters.csv
+Brent,M4,log_variance_low,0.951887988037,,results/student_t/student_t_model_parameters.csv
+Brent,M4,log_variance_ratio,1.63529268974,,results/student_t/student_t_model_parameters.csv
+Brent,M4-t,low_to_high_intercept,-3.96894765363,,results/student_t/student_t_model_parameters.csv
+Brent,M4-t,low_to_high_vix,5.13704358331,,results/student_t/student_t_model_parameters.csv
+Brent,M4-t,high_to_high_intercept,5.52030957005,,results/student_t/student_t_model_parameters.csv
+Brent,M4-t,high_to_high_vix,-0.216765705386,,results/student_t/student_t_model_parameters.csv
+Brent,M4-t,mean_low,0.0399569430791,,results/student_t/student_t_model_parameters.csv
+Brent,M4-t,mean_high,0.0335223609292,,results/student_t/student_t_model_parameters.csv
+Brent,M4-t,log_variance_low,0.388719162177,,results/student_t/student_t_model_parameters.csv
+Brent,M4-t,log_variance_ratio,1.49770492141,,results/student_t/student_t_model_parameters.csv
+Brent,M4-t,log_df_minus_2,1.12458789565,,results/student_t/student_t_model_parameters.csv
+Brent,M4-t,df,5.07894773967,,results/student_t/student_t_model_parameters.csv
+Brent,M5,low_to_high_intercept,-3.60488718007,,results/student_t/student_t_model_parameters.csv
+Brent,M5,low_to_high_gpr,0.710917215875,,results/student_t/student_t_model_parameters.csv
+Brent,M5,low_to_high_vix,-0.282939317373,,results/student_t/student_t_model_parameters.csv
+Brent,M5,high_to_high_intercept,2.27860506208,,results/student_t/student_t_model_parameters.csv
+Brent,M5,high_to_high_gpr,-0.283066332369,,results/student_t/student_t_model_parameters.csv
+Brent,M5,high_to_high_vix,1.154588235,,results/student_t/student_t_model_parameters.csv
+Brent,M5,mean_low,0.109386217713,,results/student_t/student_t_model_parameters.csv
+Brent,M5,mean_high,-0.275662732503,,results/student_t/student_t_model_parameters.csv
+Brent,M5,log_variance_low,0.980204173511,,results/student_t/student_t_model_parameters.csv
+Brent,M5,log_variance_ratio,1.62221865649,,results/student_t/student_t_model_parameters.csv
+Brent,M5-t,low_to_high_intercept,-4.50022140892,,results/student_t/student_t_model_parameters.csv
+Brent,M5-t,low_to_high_gpr,-1.25014674878,,results/student_t/student_t_model_parameters.csv
+Brent,M5-t,low_to_high_vix,5.23572482372,,results/student_t/student_t_model_parameters.csv
+Brent,M5-t,high_to_high_intercept,6.00923260394,,results/student_t/student_t_model_parameters.csv
+Brent,M5-t,high_to_high_gpr,1.57180809962,,results/student_t/student_t_model_parameters.csv
+Brent,M5-t,high_to_high_vix,-0.0487545012026,,results/student_t/student_t_model_parameters.csv
+Brent,M5-t,mean_low,0.0415587749922,,results/student_t/student_t_model_parameters.csv
+Brent,M5-t,mean_high,0.0328984641387,,results/student_t/student_t_model_parameters.csv
+Brent,M5-t,log_variance_low,0.394672109976,,results/student_t/student_t_model_parameters.csv
+Brent,M5-t,log_variance_ratio,1.49158873077,,results/student_t/student_t_model_parameters.csv
+Brent,M5-t,log_df_minus_2,1.11967329734,,results/student_t/student_t_model_parameters.csv
+Brent,M5-t,df,5.0638530708,,results/student_t/student_t_model_parameters.csv
+WTI,M4,low_to_high_intercept,-3.55819302459,,results/student_t/student_t_model_parameters.csv
+WTI,M4,low_to_high_vix,0.359569135644,,results/student_t/student_t_model_parameters.csv
+WTI,M4,high_to_high_intercept,1.49983215841,,results/student_t/student_t_model_parameters.csv
+WTI,M4,high_to_high_vix,0.7092885919,,results/student_t/student_t_model_parameters.csv
+WTI,M4,mean_low,0.0908082916419,,results/student_t/student_t_model_parameters.csv
+WTI,M4,mean_high,-0.421605890902,,results/student_t/student_t_model_parameters.csv
+WTI,M4,log_variance_low,1.22543494183,,results/student_t/student_t_model_parameters.csv
+WTI,M4,log_variance_ratio,1.94497574257,,results/student_t/student_t_model_parameters.csv
+WTI,M4-t,low_to_high_intercept,-4.30022871051,,results/student_t/student_t_model_parameters.csv
+WTI,M4-t,low_to_high_vix,0.207680417209,,results/student_t/student_t_model_parameters.csv
+WTI,M4-t,high_to_high_intercept,3.80528259406,,results/student_t/student_t_model_parameters.csv
+WTI,M4-t,high_to_high_vix,0.614934116302,,results/student_t/student_t_model_parameters.csv
+WTI,M4-t,mean_low,0.102807051055,,results/student_t/student_t_model_parameters.csv
+WTI,M4-t,mean_high,-0.0835056348202,,results/student_t/student_t_model_parameters.csv
+WTI,M4-t,log_variance_low,1.08817544641,,results/student_t/student_t_model_parameters.csv
+WTI,M4-t,log_variance_ratio,1.41469539955,,results/student_t/student_t_model_parameters.csv
+WTI,M4-t,log_df_minus_2,1.59011408869,,results/student_t/student_t_model_parameters.csv
+WTI,M4-t,df,6.90430842256,,results/student_t/student_t_model_parameters.csv
+WTI,M5,low_to_high_intercept,-3.57053820995,,results/student_t/student_t_model_parameters.csv
+WTI,M5,low_to_high_gpr,0.284324327743,,results/student_t/student_t_model_parameters.csv
+WTI,M5,low_to_high_vix,0.234330626714,,results/student_t/student_t_model_parameters.csv
+WTI,M5,high_to_high_intercept,1.54260464662,,results/student_t/student_t_model_parameters.csv
+WTI,M5,high_to_high_gpr,-0.039663146154,,results/student_t/student_t_model_parameters.csv
+WTI,M5,high_to_high_vix,0.722237521796,,results/student_t/student_t_model_parameters.csv
+WTI,M5,mean_low,0.0926875028554,,results/student_t/student_t_model_parameters.csv
+WTI,M5,mean_high,-0.414886798713,,results/student_t/student_t_model_parameters.csv
+WTI,M5,log_variance_low,1.21713462119,,results/student_t/student_t_model_parameters.csv
+WTI,M5,log_variance_ratio,1.93126776985,,results/student_t/student_t_model_parameters.csv
+WTI,M5-t,low_to_high_intercept,-4.23941247252,,results/student_t/student_t_model_parameters.csv
+WTI,M5-t,low_to_high_gpr,0.379247279764,,results/student_t/student_t_model_parameters.csv
+WTI,M5-t,low_to_high_vix,0.234416996288,,results/student_t/student_t_model_parameters.csv
+WTI,M5-t,high_to_high_intercept,3.66631264232,,results/student_t/student_t_model_parameters.csv
+WTI,M5-t,high_to_high_gpr,0.338463626287,,results/student_t/student_t_model_parameters.csv
+WTI,M5-t,high_to_high_vix,0.551733977247,,results/student_t/student_t_model_parameters.csv
+WTI,M5-t,mean_low,0.103419201132,,results/student_t/student_t_model_parameters.csv
+WTI,M5-t,mean_high,-0.095355930776,,results/student_t/student_t_model_parameters.csv
+WTI,M5-t,log_variance_low,1.0988873101,,results/student_t/student_t_model_parameters.csv
+WTI,M5-t,log_variance_ratio,1.43333700534,,results/student_t/student_t_model_parameters.csv
+WTI,M5-t,log_df_minus_2,1.61800517587,,results/student_t/student_t_model_parameters.csv
+WTI,M5-t,df,7.04302033732,,results/student_t/student_t_model_parameters.csv
+WTI,M2,Unavailable in archive,,,

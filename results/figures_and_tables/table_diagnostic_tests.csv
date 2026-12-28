@@ -1,0 +1,13 @@
+Test,Brent statistic,Brent p,WTI statistic,WTI p
+ADF,-60.0881619,<1e-300 (underflow),-16.29524728,3.31e-29
+KPSS,0.3161072065,>=0.10 (table bound),0.2706377741,>=0.10 (table bound)
+"Ljung-Box return, lag 5",3.113829966,0.682,12.17218366,0.0325
+"Ljung-Box return, lag 10",12.52095208,0.252,23.62386401,0.00866
+"Ljung-Box return, lag 20",26.29190738,0.156,40.3807253,0.00447
+"Ljung-Box squared return, lag 5",224.2622222,1.81e-46,391.8403391,1.7e-82
+"Ljung-Box squared return, lag 10",323.9483826,1.33e-63,535.7492136,1e-108
+"Ljung-Box squared return, lag 20",755.6288411,3.66e-147,871.7929589,7.88e-172
+"ARCH-LM, lag 5",160.870517,6.46e-33,246.4444311,3.18e-51
+"ARCH-LM, lag 10 (primary)",186.3926443,1.1e-34,265.689618,2.71e-51
+"ARCH-LM, lag 20",301.4895213,4.01e-52,329.1476835,8.67e-58
+Jarque-Bera,5652.97644,<1e-300 (underflow),7835.994001,<1e-300 (underflow)

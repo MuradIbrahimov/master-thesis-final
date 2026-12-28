@@ -1,0 +1,16 @@
+Model,Specification
+"B0, B1, B1-t",Constant variance and Gaussian or Student-t GARCH
+"M1, M2",Two- and three-state Gaussian Markov models
+"M3, M4, M5","GPR, VIX, or GPR and VIX transitions"
+"M4-t, M5-t",Student-t Markov switching with VIX or GPR and VIX
+"M6, M7","VIX and OVX transitions, with GPR in M7"
+"E1, E2, E3","General AI-GPR, Oil GPR and keyword GPR"
+"MG0-G, MG0-T",MS-GARCH with constant transitions
+"MG4-G, MG4-T",MS-GARCH with VIX transitions
+"MG5-G, MG5-T",MS-GARCH with GPR and VIX transitions
+"GARCH-G, GARCH-T",Gaussian and Student-t GARCH benchmarks
+"MS-GARCH-G, MS-GARCH-T",Gaussian and Student-t switching GARCH benchmarks
+"Constant, Historical, EWMA, HAR",Simple volatility benchmarks
+"Brent-based HAR, WTI-based HAR",HAR with oil-market features
+"Ridge, XGBoost, RNN, LSTM","Regularized regression, boosting and recurrent learners"
+"F0, F1, F4, F5","Own history, risk indices, econometric moments and state probabilities"

@@ -1,0 +1,4 @@
+Rule,Return (%),Volatility (%),Max drawdown (%),Turnover (%)
+Own GARCH,5.83,10.68,-21.32,434.86
+Oil volatility,4.81,10.87,-25.32,573.29
+Oil regime,4.84,10.79,-25.12,562.17

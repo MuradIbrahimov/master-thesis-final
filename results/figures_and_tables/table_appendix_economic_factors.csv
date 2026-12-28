@@ -1,0 +1,7 @@
+Market,Factor,LR,Draws,p,Holm p
+Brent,Inventory,0.004,199,1.0000,1.0000
+Brent,Production,3.620,199,0.3450,1.0000
+Brent,Futures spread,0.676,199,0.8100,1.0000
+WTI,Inventory,0.944,199,0.6400,1.0000
+WTI,Production,5.298,199,0.1550,0.9300
+WTI,Futures spread,1.929,199,0.4550,1.0000

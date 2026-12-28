@@ -1,0 +1,3 @@
+market,horizon,model,test,refit,n,first_date,last_date,loss_benchmark,loss_extended,difference,low95,high95,raw_p
+Brent,5,Ridge,tone,every January,1628,2020-01-02,2026-10-20,3.249172677,3.308242976,0.05907029901,-0.02607697913,0.1176617676,0.1008
+WTI,5,Ridge,tone,every January,1544,2020-01-02,2026-10-20,2.94229728,3.025459841,0.08316256058,-0.02484375835,0.1539104652,0.0566

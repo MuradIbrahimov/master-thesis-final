@@ -1,0 +1,21 @@
+market,target,score,period,n,difference
+Brent,volatility,oil_direction,2006-2019,168,0.003861045
+Brent,volatility,oil_direction,2020-2026,81,0.00012677082
+Brent,volatility,oil_direction,2022,12,-0.0019978874
+Brent,volatility,oil_direction,2026,9,0.012177551
+Brent,volatility,oil_direction,without 2020,237,0.0027890803
+Brent,price,oil_direction,2006-2019,168,1.2487859
+Brent,price,oil_direction,2020-2026,81,0.95086913
+Brent,price,oil_direction,2022,12,1.6961447
+Brent,price,oil_direction,2026,9,1.4052687
+Brent,price,oil_direction,without 2020,237,1.401239
+WTI,volatility,oil_direction,2006-2019,168,-0.00026763431
+WTI,volatility,oil_direction,2020-2026,80,-0.00053951666
+WTI,volatility,oil_direction,2022,12,-0.012265151
+WTI,volatility,oil_direction,2026,9,0.0078027998
+WTI,volatility,oil_direction,without 2020,237,-0.0016877744
+WTI,price,oil_direction,2006-2019,168,0.72225431
+WTI,price,oil_direction,2020-2026,81,0.52336674
+WTI,price,oil_direction,2022,12,0.87502864
+WTI,price,oil_direction,2026,9,2.3087525
+WTI,price,oil_direction,without 2020,237,0.84727097

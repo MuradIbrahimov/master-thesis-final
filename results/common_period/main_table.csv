@@ -1,0 +1,7 @@
+question,market,horizon,loss,n,first_date,last_date,loss_benchmark,loss_extended,difference,low95,high95,raw_p,holm_p,better
+GPR and VIX regimes: M5 against Student-t GARCH,Brent,next return,QLIKE,1737,2020-01-02,2026-11-30,2.962711437,3.352337482,0.3896260449,-0.37771555,0.8251227086,0.2099,0.602,False
+GPR and VIX regimes: M5 against Student-t GARCH,WTI,next return,QLIKE,1727,2020-01-02,2026-11-30,2.924206909,3.113676156,0.1894692473,-0.1539588065,0.4228503486,0.2183,0.602,False
+Conflict-news tone: ridge S3 against S2,Brent,next 5 returns,QLIKE,1653,2020-01-02,2026-11-24,3.271093981,3.322520839,0.05142685758,-0.03250908681,0.1079672769,0.1744,0.602,False
+Conflict-news tone: ridge S3 against S2,WTI,next 5 returns,QLIKE,1568,2020-01-02,2026-11-23,2.946678773,3.026226133,0.07954736024,-0.02892517803,0.1514985712,0.0722,0.4332,False
+Oil-report sentiment: P2 against P1,Brent,mean of next 20 quotes,MSPE,82,2020-01-14,2026-10-06,83.05266833,82.09965813,-0.9530101923,-2.032941886,0.4201768955,0.1204,0.602,False
+Oil-report sentiment: P2 against P1,WTI,mean of next 20 quotes,MSPE,82,2020-01-14,2026-10-06,88.18310699,87.3334711,-0.8496358993,-1.936866072,0.3318429709,0.1428,0.602,False

@@ -1,0 +1,15 @@
+Variable,Provider,Series ID,Frequency,Period
+Brent spot price,EIA,DCOILBRENTEU,Daily,2000-01-04 to 2026-10-26
+WTI spot price,EIA,DCOILWTICO,Daily,2000-01-04 to 2026-10-26
+VIX,Cboe via FRED,VIXCLS,Daily,2000-01-03 to 2026-10-26
+OVX,Cboe via FRED,OVXCLS,Daily,2007-05-10 to 2026-10-26
+Daily GPR,Caldara and Iacoviello,GPRD,Daily,2000-01-01 to 2026-10-26
+Alternative GPR,Iacoviello and Tong,GPR_AI / GPR_OIL / GPR_AER,Daily,2000-01-01 to 2026-10-26
+US crude production,EIA,MCRFPUS2,Monthly,2000-01-01 to 2026-09-01
+Commercial crude inventories,EIA,WPSR Table 1 commercial excluding SPR,Weekly,2011-12-30 to 2026-10-16
+WTI futures spread,EIA,RCLC1 / RCLC2,Daily,2000-01-04 to 2024-04-05
+Henry Hub gas price,EIA,RNGWHHD,Daily,2000-01-10 to 2026-10-26
+Heating oil spot price,EIA,EER_EPD2F_PF4_Y35NY_DPG,Daily,2000-01-05 to 2026-10-26
+XLE adjusted price,Yahoo Finance,XLE,Daily,2000-01-03 to 2026-10-26
+XLE and SPY NAV returns,State Street,XLE NAV + ex-date cash / SPY NAV + ex-date cash,Daily,2003-12-01 to 2026-10-26
+Conflict news,GDELT Project,conflict_rate_per_1000,Daily,2015-02-20 to 2026-10-26

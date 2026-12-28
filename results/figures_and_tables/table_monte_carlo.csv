@@ -1,0 +1,11 @@
+DGP,Estimator,Fits,Intervals,Bias (pp),RMSE (pp),Coverage (%)
+A,Gaussian,400,400,-0.12,1.45,91.00
+A,Student-t estimated df,400,400,-0.12,1.45,90.75
+B,Gaussian,400,400,-0.01,2.82,85.75
+B,Student-t estimated df,400,400,0.13,1.99,91.00
+B8,Gaussian,400,400,-0.09,2.22,88.25
+B8,Student-t estimated df,400,400,-0.08,1.70,94.00
+D,Gaussian,400,400,0.15,1.35,91.50
+D,Student-t estimated df,400,400,0.11,1.30,92.00
+E,Gaussian,400,400,-0.08,1.27,81.50
+E,Student-t estimated df,400,400,0.03,1.40,90.50

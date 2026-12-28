@@ -1,0 +1,5 @@
+own,gifuni,n,pearson,spearman
+finbert,gifuni_bert,294,0.267871,0.247613
+finbert,gifuni_vader,294,0.173152,0.15904
+vader,gifuni_bert,294,0.0956728,0.0819054
+vader,gifuni_vader,294,0.0855286,0.0899237

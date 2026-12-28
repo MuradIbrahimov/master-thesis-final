@@ -1,0 +1,17 @@
+window,market,family,added,likelihood_ratio,p_chi2_2df,both_reliable
+primary,Brent,G,VIX,22.121976,1.5713537e-05,False
+primary,Brent,G,GPR,9.647774,0.0080354924,False
+primary,Brent,T,VIX,11.072358,0.0039415588,False
+primary,Brent,T,GPR,5.871074,0.053102196,False
+primary,WTI,G,VIX,13.390746,0.0012366205,True
+primary,WTI,G,GPR,2.17244,0.3374898,True
+primary,WTI,T,VIX,13.255484,0.0013231474,True
+primary,WTI,T,GPR,4.040494,0.1326227,False
+through2019,Brent,G,VIX,28.30513,7.1386997e-07,False
+through2019,Brent,G,GPR,6.666528,0.035676467,False
+through2019,Brent,T,VIX,22.20467,1.5077078e-05,False
+through2019,Brent,T,GPR,2.003128,0.36730453,False
+through2019,WTI,G,VIX,19.80774,4.9980881e-05,True
+through2019,WTI,G,GPR,1.84124,0.39827204,True
+through2019,WTI,T,VIX,18.0355,0.00012123861,True
+through2019,WTI,T,GPR,2.8838,0.23647802,False

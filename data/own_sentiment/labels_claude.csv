@@ -1,0 +1,151 @@
+number,label,reason
+1,neutral,"Demand flat, offsetting patterns"
+2,negative,Cheaper gas dampens fuel oil demand
+3,neutral,Explains what the forecast leaves out
+4,neutral,Fragment without direction
+5,neutral,Technical gas-to-oil ratio fact
+6,neutral,"Unclear, partial statement about production levels"
+7,neutral,"Plain price average, no direction"
+8,neutral,General fact about product prices
+9,positive,Emerging economies drive consumption growth
+10,neutral,"Price differentials explained, no direction"
+11,negative,New field adds supply
+12,negative,Prices expected to decline
+13,positive,Voluntary cuts reduced supply
+14,positive,Higher prices expected if OPEC holds output
+15,neutral,"Demand recovery, but may trigger higher quotas"
+16,neutral,"Breakdown of disruptions, no change stated"
+17,neutral,Demand growth met by added supply
+18,positive,Stronger economy and higher crude prices
+19,negative,Lower prices and inventory builds
+20,negative,More non-OPEC supply expected
+21,negative,Saudi Arabia adds supply to lower prices
+22,neutral,Describes price sensitivity of tight oil
+23,neutral,Demand about unchanged
+24,negative,Brent price expected to decline
+25,neutral,Table note
+26,positive,Rising probability of price above $100
+27,positive,"Low inventories, disruptions, strong demand, high prices"
+28,neutral,"Emissions fact, small mixed changes"
+29,positive,Distillate consumption growing
+30,neutral,Prices assumed to stay near current levels
+31,negative,WTI futures price fell
+32,negative,Production at highest level in decades
+33,positive,Production lower than previously expected
+34,negative,Monthly average crude prices decreased
+35,neutral,"Price up, then down"
+36,positive,High demand supports crude prices
+37,neutral,Introduces biofuels table
+38,negative,Forecast keeps crude cost at low levels
+39,positive,Global consumption projected to rise
+40,negative,World consumption fell sharply
+41,neutral,"Slight supply decline, but COVID and low prices"
+42,neutral,"Gasoline crack spread, not crude value"
+43,neutral,"Inventory level, no comparison"
+44,positive,Inventories well below average
+45,positive,Global consumption up strongly
+46,negative,Extra oil added to world market
+47,neutral,Background on past speculation
+48,negative,Demand declined slightly
+49,positive,OECD consumption returns to growth
+50,negative,OPEC production increasing
+51,positive,Gasoline demand projected to increase
+52,neutral,General point about role of stocks
+53,positive,Large reduction in commercial stocks
+54,negative,OPEC non-crude supply increasing
+55,negative,High production built inventories
+56,neutral,Company transaction fact
+57,neutral,Prices remain near current levels
+58,positive,Crude cost projected higher than 2007
+59,negative,Prices declining
+60,positive,Small increase in petroleum demand
+61,neutral,"OPEC output rises, then eases"
+62,positive,"World oil demand increasing, Asia recovering"
+63,negative,Non-OPEC supply rising
+64,positive,"Lower Canadian supply growth, project delays"
+65,neutral,"Volatility only, no price direction"
+66,positive,"Consumption outpaces supply, upward price pressure"
+67,positive,Brent forecast above 2017 average
+68,positive,"Firm price outlook, reduced quotas"
+69,positive,Very little stockbuild
+70,neutral,"Fragment, no clear direction"
+71,positive,Falling inventories support firming prices
+72,neutral,Production swings both ways
+73,negative,OPEC production rising
+74,neutral,"Forecast raised, but WTI discount persists"
+75,neutral,Section heading question
+76,positive,Inventories fell
+77,neutral,Volatility and confidence interval facts
+78,negative,Price forecast cut
+79,positive,US production expected to decline
+80,negative,Projected prices below 2006 level
+81,neutral,Fragment listing factors with opposing effects
+82,negative,Surplus capacity increasing
+83,neutral,Pipeline conversion fact
+84,negative,OPEC capacity growing
+85,neutral,"Possible indirect effect, direction not stated"
+86,neutral,Mixed crack spread movements
+87,neutral,Disruptions virtually unchanged
+88,positive,Mentions rising oil market prices
+89,negative,Crude prices expected to fall
+90,negative,Brent prices decreased
+91,neutral,"High volatility, no price direction"
+92,negative,Refiners reduce crude inputs
+93,neutral,"Exports rose, but duties also rising"
+94,positive,OPEC+ expected to produce below target
+95,positive,Brent up strongly to highest since 2023
+96,positive,"Low inventories, OPEC+ underproducing"
+97,positive,Prices could be higher than forecast
+98,neutral,"Company spending, mixed signals"
+99,neutral,"Firm prices first, then gradual slide"
+100,positive,"Front spread highest in years, suggests tightness"
+101,negative,Mars crude lost value relative to others
+102,negative,Inventories rising above average
+103,positive,Only limited production increases expected
+104,neutral,OPEC aims for balance
+105,neutral,"Supply risk, but financial crisis context"
+106,positive,Distillate demand growing strongly
+107,negative,More Iranian oil on oversupplied market
+108,negative,US production growing
+109,positive,"High price, disruptions and strong demand"
+110,neutral,Definition
+111,negative,Supply increase allows stock build
+112,negative,Lower household spending on heating oil
+113,neutral,"Outlook could change, direction not stated"
+114,negative,Production recovering and growing
+115,neutral,Remark on export limit under sanctions
+116,negative,Crude prices expected to decline
+117,positive,Prices rose on Iraq uncertainty
+118,negative,Brent price expected to fall
+119,neutral,Open interest fact
+120,negative,Production at highest level since 1987
+121,neutral,Emissions mostly unchanged
+122,positive,Larger supply disruption in Iran
+123,positive,Heating oil prices spiked upward
+124,neutral,"Relative WTI discount, demand and supply both up"
+125,neutral,Production unchanged
+126,neutral,No stated effect
+127,neutral,"Limited pressure now, upward pressure later"
+128,negative,Gasoline stocks above last year and average
+129,positive,Brent price expected to rise
+130,neutral,Trade balance fact
+131,negative,Very large consumption decline
+132,positive,Significant oil production outages
+133,positive,Attacks shut in production
+134,negative,OPEC production increasing
+135,neutral,Spread between two crudes only
+136,negative,Price falls as inventories build
+137,neutral,Mainly about coal demand
+138,negative,Former Soviet output rising further
+139,neutral,Contract timing detail
+140,negative,"Inventories build, demand growth slows"
+141,neutral,Production rises alongside recovering demand
+142,positive,Brent rose to highest since 2015
+143,neutral,Stable prices
+144,negative,"Crude price decline, economic uncertainty"
+145,negative,More Mexican production expected
+146,positive,Prices far above a year earlier
+147,positive,US production declining further
+148,positive,Spare capacity diminished
+149,positive,Ban restricts Russian oil supply
+150,negative,Substantial decline in heating oil demand

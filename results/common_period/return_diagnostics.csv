@@ -1,0 +1,25 @@
+market,test,statistic,p
+Brent,ADF,-25.52788515,0
+Brent,KPSS,0.1006533693,0.1
+Brent,"Ljung-Box return, lag 5",3.377362121,0.6420199833
+Brent,"Ljung-Box return, lag 10",14.87167947,0.1368106996
+Brent,"Ljung-Box return, lag 20",39.12037982,0.006441284383
+Brent,"Ljung-Box squared return, lag 5",275.8709826,1.534508494e-57
+Brent,"Ljung-Box squared return, lag 10",414.7400481,6.84751471e-83
+Brent,"Ljung-Box squared return, lag 20",942.2040969,8.121022811e-187
+Brent,"ARCH-LM, lag 5",196.6303818,1.493340624e-40
+Brent,"ARCH-LM, lag 10",237.0033162,2.916438078e-45
+Brent,"ARCH-LM, lag 20",378.2741977,6.472672407e-68
+Brent,Jarque-Bera,5811.816292,0
+WTI,ADF,-50.0800117,0
+WTI,KPSS,0.1100555089,0.1
+WTI,"Ljung-Box return, lag 5",9.114093918,0.1045989622
+WTI,"Ljung-Box return, lag 10",17.64178789,0.06131528404
+WTI,"Ljung-Box return, lag 20",31.73711646,0.04618129023
+WTI,"Ljung-Box squared return, lag 5",509.2339693,8.109599706e-108
+WTI,"Ljung-Box squared return, lag 10",711.8236544,1.817650773e-146
+WTI,"Ljung-Box squared return, lag 20",1152.900885,8.80380622e-232
+WTI,"ARCH-LM, lag 5",318.6715194,9.666616673e-67
+WTI,"ARCH-LM, lag 10",346.3758724,2.340898428e-68
+WTI,"ARCH-LM, lag 20",418.1620976,3.462065856e-76
+WTI,Jarque-Bera,8921.006647,0

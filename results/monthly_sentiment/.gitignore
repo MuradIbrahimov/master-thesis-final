@@ -1,0 +1,6 @@
+# The original replication repository does not state a data redistribution license.
+/sentiment_reconstruction.csv
+/monthly_price_and_regime.csv
+/forecast_paths.csv.gz
+/figures/01_oil_text_sentiment.*
+/figures/02_real_oil_prices_and_regimes.*

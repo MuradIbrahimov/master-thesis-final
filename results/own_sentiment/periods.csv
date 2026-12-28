@@ -1,0 +1,25 @@
+market,target,score,period,n,difference
+Brent,volatility,finbert,2006-2019,168,0.0013119823
+Brent,volatility,finbert,2020-2026,81,0.0034542778
+Brent,volatility,finbert,2022,12,0.0099831299
+Brent,volatility,finbert,2026,9,0.0042261339
+Brent,volatility,finbert,without 2020,237,0.0017124905
+Brent,volatility,finbert,without late PDFs,240,0.0021726929
+Brent,price,finbert,2006-2019,168,0.39214819
+Brent,price,finbert,2020-2026,81,-0.78296011
+Brent,price,finbert,2022,12,-1.8004132
+Brent,price,finbert,2026,9,-3.6351159
+Brent,price,finbert,without 2020,237,0.011376255
+Brent,price,finbert,without late PDFs,240,-0.039666819
+WTI,volatility,finbert,2006-2019,168,0.0020655265
+WTI,volatility,finbert,2020-2026,80,0.0065860868
+WTI,volatility,finbert,2022,12,0.0073458097
+WTI,volatility,finbert,2026,9,-0.00036892509
+WTI,volatility,finbert,without 2020,237,0.0018730727
+WTI,volatility,finbert,without late PDFs,239,0.0038884423
+WTI,price,finbert,2006-2019,168,0.35958388
+WTI,price,finbert,2020-2026,81,-0.81121201
+WTI,price,finbert,2022,12,-2.2451403
+WTI,price,finbert,2026,9,-2.6631068
+WTI,price,finbert,without 2020,237,0.016009493
+WTI,price,finbert,without late PDFs,240,-0.086706711

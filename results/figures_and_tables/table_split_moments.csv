@@ -1,0 +1,7 @@
+Market,Period,n,Mean (%),SD (%),Skewness,Excess kurtosis
+Brent,Training 2000–15,3750,0.01,2.34,-0.34,5.99
+Brent,Validation 2016–19,1020,0.06,2.17,0.35,2.30
+Brent,Test 2020–26,1725,0.04,3.68,-2.54,71.26
+WTI,Training 2000–15,3633,0.01,2.59,-0.51,7.13
+WTI,Validation 2016–19,1000,0.05,2.27,0.33,3.67
+WTI,Test 2020–26,1703,0.07,3.58,0.93,30.83

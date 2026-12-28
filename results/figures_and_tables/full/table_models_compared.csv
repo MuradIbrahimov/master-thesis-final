@@ -1,0 +1,24 @@
+Model,Specification
+B0,Constant variance
+B1,"Gaussian GARCH(1,1)"
+B1-t,"Student-t GARCH(1,1)"
+M1,"Gaussian Markov, constant transitions"
+M2,"Gaussian Markov, three states"
+M3,"Gaussian Markov, GPR transitions"
+M4 / M4-t,"Gaussian / Student-t Markov, VIX transitions"
+M5 / M5-t,"Gaussian / Student-t Markov, GPR and VIX transitions"
+MG0-G / MG0-T,"Gaussian / Student-t MS-GARCH, constant transitions"
+MG4-G / MG4-T,"Gaussian / Student-t MS-GARCH, VIX transitions"
+MG5-G / MG5-T,"Gaussian / Student-t MS-GARCH, GPR and VIX transitions"
+E1 / E2 / E3,"AI GPR / oil GPR / keyword GPR, each with VIX"
+GARCH-G / GARCH-T,Gaussian / Student-t GARCH benchmark
+MS-G / MS-T,Gaussian / Student-t fixed-variance Markov benchmark
+MS-G-GPR / MS-G-VIX / MS-G-GPR-VIX / MS-G-OVX,Gaussian Markov models with predictor-driven transitions
+MS-GARCH-G / MS-GARCH-T,Gaussian / Student-t Markov-switching GARCH
+MS-GARCH-VO-T,Student-t MS-GARCH with VIX and OVX
+Constant / Historical / EWMA,"Constant, historical and exponentially weighted benchmarks"
+HAR / HAR-X2-B / HAR-X2-W / HAR-X3-B / HAR-X3-W,Heterogeneous autoregression and oil-feature variants
+Ridge / XGBoost / RNN / LSTM,"Regularized regression, boosting and recurrent learners"
+XGBoost-log,Boosting on the log target
+F0 / F1 / F4 / F5,Own history / financial predictors / econometric moments / predicted state
+F4-Brent / F5-Brent,Brent-based econometric moments and predicted state for XLE

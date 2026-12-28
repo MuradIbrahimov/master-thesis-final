@@ -1,0 +1,57 @@
+market,model,n,qlike,dates
+Brent,B0,1737,4.251404034,all dates
+Brent,B1,1737,2.943920922,all dates
+Brent,B1-t,1737,2.962711437,all dates
+Brent,M1,1737,3.44060145,all dates
+Brent,M3,1737,3.393912462,all dates
+Brent,M4,1737,3.353556027,all dates
+Brent,M5,1737,3.352337482,all dates
+WTI,B0,1727,3.855427338,all dates
+WTI,B1,1727,2.920329806,all dates
+WTI,B1-t,1727,2.924206909,all dates
+WTI,M1,1727,3.146863926,all dates
+WTI,M3,1727,3.148391407,all dates
+WTI,M4,1727,3.110442077,all dates
+WTI,M5,1727,3.113676156,all dates
+Brent,B0,1734,3.606939331,without 20 to 22 April 2020
+Brent,B1,1734,2.918626855,without 20 to 22 April 2020
+Brent,B1-t,1734,2.935457651,without 20 to 22 April 2020
+Brent,M1,1734,3.115241141,without 20 to 22 April 2020
+Brent,M3,1734,3.098212709,without 20 to 22 April 2020
+Brent,M4,1734,3.070904817,without 20 to 22 April 2020
+Brent,M5,1734,3.074100706,without 20 to 22 April 2020
+WTI,B0,1726,3.691956649,without 20 to 22 April 2020
+WTI,B1,1726,2.91187758,without 20 to 22 April 2020
+WTI,B1-t,1726,2.915461522,without 20 to 22 April 2020
+WTI,M1,1726,3.082010774,without 20 to 22 April 2020
+WTI,M3,1726,3.083830375,without 20 to 22 April 2020
+WTI,M4,1726,3.050981087,without 20 to 22 April 2020
+WTI,M5,1726,3.053872275,without 20 to 22 April 2020
+Brent,B0,1676,2.997963158,without March to May 2020
+Brent,B1,1676,2.777814332,without March to May 2020
+Brent,B1-t,1676,2.789796811,without March to May 2020
+Brent,M1,1676,2.78667974,without March to May 2020
+Brent,M3,1676,2.796302241,without March to May 2020
+Brent,M4,1676,2.791981059,without March to May 2020
+Brent,M5,1676,2.798664498,without March to May 2020
+WTI,B0,1666,2.897061715,without March to May 2020
+WTI,B1,1666,2.75634171,without March to May 2020
+WTI,B1-t,1666,2.757402429,without March to May 2020
+WTI,M1,1666,2.744628551,without March to May 2020
+WTI,M3,1666,2.746924612,without March to May 2020
+WTI,M4,1666,2.743003683,without March to May 2020
+WTI,M5,1666,2.744301643,without March to May 2020
+Brent,B0,1487,3.025631792,without 2020
+Brent,B1,1487,2.741652375,without 2020
+Brent,B1-t,1487,2.745962748,without 2020
+Brent,M1,1487,2.795185882,without 2020
+Brent,M3,1487,2.805554336,without 2020
+Brent,M4,1487,2.799841466,without 2020
+Brent,M5,1487,2.807172404,without 2020
+WTI,B0,1477,2.920104818,without 2020
+WTI,B1,1477,2.737796459,without 2020
+WTI,B1-t,1477,2.739126751,without 2020
+WTI,M1,1477,2.7615489,without 2020
+WTI,M3,1477,2.764079527,without 2020
+WTI,M4,1477,2.76038556,without 2020
+WTI,M5,1477,2.7621152,without 2020

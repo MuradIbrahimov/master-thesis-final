@@ -1,0 +1,5 @@
+market,rounds,rolling_training_mspe,selected
+Brent,25,1.82803027233,True
+Brent,60,1.88836259763,False
+WTI,25,1.38151391973,True
+WTI,60,1.39486502871,False
