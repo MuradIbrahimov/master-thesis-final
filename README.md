@@ -91,6 +91,7 @@ python side_checks.py
 python state_models.py
 python figures.py
 python review_checks.py
+python risk_alert.py
 ```
 
 ## Data
