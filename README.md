@@ -8,6 +8,7 @@ This thesis tests whether regime-switching models and news sentiment improve for
 - `code/` contains the baseline scripts, model extensions and the script that builds the thesis figures and tables.
 - `data/` contains the available input snapshots and processed panels.
 - `results/` contains stored estimates, forecast paths and thesis exhibits.
+- `results/diagrams/` contains three diagrams from Chapter 2 as editable draw.io files and PNG pictures.
 - `archives/` contains simulation and fitted-model checkpoints.
 
 ## Use of AI
@@ -92,6 +93,7 @@ python state_models.py
 python figures.py
 python review_checks.py
 python risk_alert.py
+python negative_wti_price.py
 ```
 
 ## Data
