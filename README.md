@@ -13,7 +13,7 @@ This thesis tests whether regime-switching models and news sentiment improve for
 
 ## Use of AI
 
-The code in this repository was written with OpenAI Codex and Anthropic's Claude Code. This covers the model scripts, tests, experiments, figures and tables.
+I used OpenAI Codex and Anthropic's Claude Code for coding assistance. They wrote and edited code for the models, tests, experiments, figures and tables. I decided what to test and reviewed the code and results.
 
 ## Install
 
