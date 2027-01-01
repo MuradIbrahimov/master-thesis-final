@@ -22,7 +22,7 @@ FIGURES = [
     ('state_overlap', 'New companion to Fig. 11', 'High-state agreement between M5 and M5-t, with Cohen’s κ by period. The last state is carried across days without observations.'),
     ('bic_forecast_loss', 'Fig. 12 and companion to Table 10', 'Training BIC above the lowest value and QLIKE in validation and test. Labels mark the models with the lowest BIC and QLIKE. Spearman ρ measures rank association.'),
     ('paired_validation', 'Fig. 13', 'Validation QLIKE differences grouped by comparison question. Basic 95% intervals use 4,000 ten-observation moving-block draws.'),
-    ('pit_and_tails', 'Fig. 14', 'Validation PIT empirical distributions with a nominal two-sided 95% KS band under independent uniforms. Tail rates at nominal 1% in each tail have pointwise Wilson intervals.'),
+    ('pit_and_tails', 'Fig. 14', 'Validation PIT empirical distributions with a nominal two-sided 95% KS band under independent uniforms. Tail rates at nominal 1% in each tail have 95% Wilson intervals.'),
     ('test_exclusions', 'Fig. 16', 'Matched one-step test losses after excluding 20–22 Apr 2020, March–May 2020 or all of 2020. Exclusions change which dates are scored. The forecast paths are kept fixed.'),
     ('monte_carlo_performance', 'New companion to Table 8', 'Bias, RMSE and interval coverage of Gaussian and estimated Student-t M5 across 400 paired paths per DGP.'),
     ('monte_carlo_null', 'New companion to Table 8', 'Gaussian M5 GPR entry estimates under the four null DGPs. The vertical line gives 3.57 pp and labels give the share of valid estimates strictly above it.'),
