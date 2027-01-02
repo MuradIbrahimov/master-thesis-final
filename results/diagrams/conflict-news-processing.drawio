@@ -1,0 +1,19 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="conflict-news-processing" name="conflict-news-processing">
+    <mxGraphModel dx="800" dy="600" grid="1" gridSize="5" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="600" pageHeight="170" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="c2" value="GDELT 2.0 Events,&lt;br&gt;eight windows per day" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#EDF2F7;strokeColor=#9FB0BF;fontColor=#1D2F42;fontFamily=Arial;fontSize=13.5;spacing=4;" vertex="1" parent="1"><mxGeometry x="0" y="0" width="182" height="56" as="geometry"/></mxCell>
+        <mxCell id="c3" value="Verbal and material&lt;br&gt;conflict events" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#EDF2F7;strokeColor=#9FB0BF;fontColor=#1D2F42;fontFamily=Arial;fontSize=13.5;spacing=4;" vertex="1" parent="1"><mxGeometry x="209" y="0" width="182" height="56" as="geometry"/></mxCell>
+        <mxCell id="c4" value="Each event counted&lt;br&gt;once in a year" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#EDF2F7;strokeColor=#9FB0BF;fontColor=#1D2F42;fontFamily=Arial;fontSize=13.5;spacing=4;" vertex="1" parent="1"><mxGeometry x="418" y="0" width="182" height="56" as="geometry"/></mxCell>
+        <mxCell id="c5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endSize=5;strokeWidth=1.3;strokeColor=#53606C;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" source="c2" target="c3" parent="1"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="c6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endSize=5;strokeWidth=1.3;strokeColor=#53606C;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" source="c3" target="c4" parent="1"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="c7" value="&lt;b&gt;Amount of conflict news&lt;/b&gt;&lt;br&gt;conflict rate and its change, threat rate,&lt;br&gt;numbers of events and mentions" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#EDF2F7;strokeColor=#9FB0BF;fontColor=#1D2F42;fontFamily=Arial;fontSize=13.5;spacing=4;" vertex="1" parent="1"><mxGeometry x="0" y="92" width="290" height="78" as="geometry"/></mxCell>
+        <mxCell id="c8" value="&lt;b&gt;Tone of conflict news&lt;/b&gt;&lt;br&gt;daily mean, negative intensity, dispersion,&lt;br&gt;three-day change, seven-day average" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#F7EEE7;strokeColor=#9FB0BF;fontColor=#1D2F42;fontFamily=Arial;fontSize=13.5;spacing=4;" vertex="1" parent="1"><mxGeometry x="310" y="92" width="290" height="78" as="geometry"/></mxCell>
+        <mxCell id="c9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endSize=5;strokeWidth=1.3;strokeColor=#53606C;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.685;entryY=0;entryDx=0;entryDy=0;" edge="1" source="c4" target="c8" parent="1"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="c10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endSize=5;strokeWidth=1.3;strokeColor=#53606C;exitX=0.2;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" source="c4" target="c7" parent="1"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="454.4" y="74"/><mxPoint x="145" y="74"/></Array></mxGeometry></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
